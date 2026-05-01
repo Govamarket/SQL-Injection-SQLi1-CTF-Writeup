@@ -33,6 +33,10 @@ The application exposes a product search interface. A baseline query returns:
 | 1 | Laptop | High-performance laptop for professionals | 999.99 | Electronics | 1 |
 | 2 | Mouse | Wireless optical mouse | 29.99 | Electronics | 1 |
 | 3 | Keyboard | Mechanical gaming keyboard | 149.99 | Electronics | 1 |
+<div>
+  <img width="754" height="301" alt="search result" src="https://github.com/user-attachments/assets/69780e17-1236-40f6-94f8-fdf881c3617e" />
+
+</div>
 
 ### Key Observations
 
@@ -64,6 +68,10 @@ This allows an attacker to break out of the string literal and inject arbitrary 
 ```sql
 ' OR 1=1 --
 ```
+<div>
+  <img width="1366" height="667" alt="sql injection" src="https://github.com/user-attachments/assets/f467bc74-60da-4fcd-ae9a-6674fc71343f" />
+
+</div>
 
 ✅ **Result:** All products returned — injection confirmed.
 
@@ -166,7 +174,7 @@ SELECT * FROM products WHERE name LIKE ?;
 
 ---
 
-## 🧠 Key Takeaways
+##  Key Point
 
 - SQL Injection remains one of **OWASP's Top 10** most critical web vulnerabilities
 - Even simple input fields can expose entire databases when unsanitized
@@ -175,7 +183,7 @@ SELECT * FROM products WHERE name LIKE ?;
 
 ---
 
-## 📄 Summary
+##  Summary
 
 This challenge demonstrated a classic **UNION-based SQL Injection** vulnerability in a product search feature. By manipulating input, it was possible to:
 
