@@ -1,8 +1,5 @@
 # SQL-Injection-SQLi1-CTF-Writeup
 
-
-# 🛡️ SQL Injection (SQLi1) – CTF Writeup
-
 ![Category](https://img.shields.io/badge/Category-Web%20Security-blue)
 ![Difficulty](https://img.shields.io/badge/Difficulty-Beginner-green)
 ![Severity](https://img.shields.io/badge/Severity-HIGH-red)
